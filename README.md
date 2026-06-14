@@ -1,4 +1,4 @@
-"C:\Blinkit_sales_Dashboard\Blinkit 2026-06-14 19-55-19.mp4"
+<img width="1282" height="726" alt="Screenshot 2026-06-14 184845" src="https://github.com/user-attachments/assets/effb3b97-8129-4393-bbe0-9845326cd5ee" />
 
 # Blinkit Sales Analysis Dashboard
 
